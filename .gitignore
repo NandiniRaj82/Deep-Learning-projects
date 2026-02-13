@@ -1,0 +1,52 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.env/
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Dataset (VERY IMPORTANT)
+# =========================
+Project-1/data/
+Project-1/data/**
+
+# Agar path thoda different ho kabhi:
+data/
+data/**
+
+# =========================
+# Large ML files (future safe)
+# =========================
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.zip
+*.tar
+*.tar.gz
+*.csv
+
+# =========================
+# Logs / Outputs
+# =========================
+*.log
+outputs/
+results/
