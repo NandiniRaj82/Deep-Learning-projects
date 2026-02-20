@@ -23,10 +23,12 @@ Thumbs.db
 # =========================
 # Dataset (VERY IMPORTANT)
 # =========================
-Project-1/data/
-Project-1/data/**
-Project-3/data/
-Project-3/data/**
+Brain_MRI_tumor/data/
+Brain_MRI_tumor/data/**
+retinal_vessel_extraction/data/
+retinal_vessel_extraction/data/**
+cell_nuclei_watershed/data/
+cell_nuclei_watershed/data/**
 
 # Agar path thoda different ho kabhi:
 data/
