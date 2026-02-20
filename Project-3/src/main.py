@@ -2,13 +2,11 @@ import os
 import cv2
 import pandas as pd
 
-from preprocess import preprocess
-from niblack import niblack_threshold
-from sauvola import sauvola_threshold
-from metrics import sensitivity
+from src.preprocess import preprocess
+from src.niblack import niblack_threshold
+from src.sauvola import sauvola_threshold
+from src.metrics import sensitivity
 
-os.makedirs("results/niblack", exist_ok=True)
-os.makedirs("results/sauvola", exist_ok=True)
 
 DATASET = "data/DRIVE/images"
 GT_PATH = "data/DRIVE/gt"
